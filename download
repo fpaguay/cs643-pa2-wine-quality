@@ -1,0 +1,30 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spark local logs/checkpoints
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Model output (track separately or via DVC)
+model/
+
+# AWS credentials — NEVER commit
+.aws/
+credentials
